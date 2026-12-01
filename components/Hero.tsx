@@ -105,7 +105,11 @@ export default function Hero() {
                 <Button href="#sac" onClick={go("#sac")}>
                   {t.hero.ctaPrimary}
                 </Button>
-                <Button href="#salon" onClick={go("#salon")} variant="ghost">
+                <Button
+                  href="#distributeurs"
+                  onClick={go("#distributeurs")}
+                  variant="ghost"
+                >
                   {t.hero.ctaSecondary}
                 </Button>
               </div>

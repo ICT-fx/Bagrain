@@ -214,7 +214,9 @@ export default function Signup() {
 
           {/* Professionnels */}
           <Reveal delay={120}>
-            <h3 className="heading-3 text-mist">{p.title}</h3>
+            <h3 id="distributeurs" className="heading-3 text-mist">
+              {p.title}
+            </h3>
             <p className="mt-3 max-w-[46ch] text-[15px] text-mist/65">
               {p.body}
             </p>

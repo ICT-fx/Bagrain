@@ -20,7 +20,6 @@ const HoodSequence = dynamic(() => import("@/components/HoodSequence"));
 const Anatomy = dynamic(() => import("@/components/Anatomy"));
 const UseCases = dynamic(() => import("@/components/UseCases"));
 const Team = dynamic(() => import("@/components/Team"));
-const Trade = dynamic(() => import("@/components/Trade"));
 const Signup = dynamic(() => import("@/components/Signup"));
 const Footer = dynamic(() => import("@/components/Footer"));
 
@@ -46,7 +45,6 @@ export default function Home() {
         <Anatomy />
         <UseCases />
         <Team />
-        <Trade />
         <Signup />
       </main>
       <Footer />

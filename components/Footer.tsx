@@ -15,7 +15,6 @@ export default function Footer() {
     { href: "#solution", label: t.nav.how },
     { href: "#anatomie", label: t.nav.anatomy },
     { href: "#equipe", label: t.nav.team },
-    { href: "#salon", label: t.nav.salon },
   ];
 
   const socials = [

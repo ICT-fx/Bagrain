@@ -17,8 +17,7 @@ npm start          # sert le build
 
 | Quoi | Où |
 | --- | --- |
-| **Dates / nom / hall / stand du salon** | [lib/site-config.ts](lib/site-config.ts) — passer `event.confirmed` à `true` une fois les dates réelles saisies. Tant que c'est `false`, la page affiche « dates à confirmer », le bouton « Ajouter au calendrier » est masqué et `/api/calendar` répond 404 : personne ne peut enregistrer un rendez-vous inventé |
-| **Email de contact** (bouton RDV, mailto) | `contactEmail` dans [lib/site-config.ts](lib/site-config.ts) |
+| **Email de contact** (mailto du pied de page) | `contactEmail` dans [lib/site-config.ts](lib/site-config.ts) |
 | **URL de production** (SEO, sitemap, hreflang) | `url` dans [lib/site-config.ts](lib/site-config.ts) |
 | **LinkedIn / Instagram** | `socials` dans [lib/site-config.ts](lib/site-config.ts) (vide = masqué) |
 | **Tous les textes FR / EN** | [lib/i18n.ts](lib/i18n.ts) — aucun texte n'est écrit dans les composants |
@@ -52,7 +51,7 @@ Expéditeur et destinataire sont dans `mail` de [lib/site-config.ts](lib/site-co
 
 Les rendus haute définition livrés par le bureau d'études sont à la racine du
 dépôt (`Sac face avant.png`, `Image Capuche dépliée.png`,
-`Image technique.  .png`, `Image stand.png`). Ils ne sont **pas** servis tels
+`Image technique.  .png`). Ils ne sont **pas** servis tels
 quels : un script les prépare pour le web.
 
 ```bash
@@ -61,7 +60,7 @@ brew install webp                                            # pour cwebp
 python3 scripts/visuels.py --profil
 ```
 
-[scripts/visuels.py](scripts/visuels.py) écrit les quatre fichiers de
+[scripts/visuels.py](scripts/visuels.py) écrit les trois fichiers de
 `public/img/` et, avec `--profil`, réimprime les tableaux de constantes à
 recopier dans le code. **À relancer à chaque nouvelle livraison de rendus.**
 
@@ -70,7 +69,6 @@ recopier dans le code. **À relancer à chaque nouvelle livraison de rendus.**
 | `sac-face-avant.webp` | détouré (fond transparent) — hero |
 | `capuche-depliee.webp` | détouré — section « Le sac » |
 | `schema-technique-hd.webp` | recadrage haute définition de la planche sans annotations, sur son fond studio — section « Anatomie » |
-| `stand-salon.webp` | conversion simple — section « Salon » |
 
 Deux constantes dépendent de ces fichiers et sont à recopier si les rendus
 changent :
@@ -157,16 +155,15 @@ ajoutait des bandes visibles sur les grands aplats sombres de la coque.
 2. Photos lifestyle en conditions réelles (métro, vélo, déjeuner) — la
    séquence de la section « problème » tient le rôle en attendant, mais c'est
    un rendu génératif, pas une prise de vue
-3. Dates / hall / numéro de stand du salon
-4. Rendu « face avant » plus grand pour le hero — le sac n'y fait que 654 px de
+3. Rendu « face avant » plus grand pour le hero — le sac n'y fait que 654 px de
    large et le hero l'affiche à 944 px sur retina. Viser 1400 px de sac
    (≈ 2400 px de rendu), puis relancer `scripts/visuels.py --profil` et
    recopier `BAG_TOP_EDGE` / `BAG_IMAGE`
-5. Portraits équipe en haute définition (les 5 actuels sont en place mais font
+4. Portraits équipe en haute définition (les 5 actuels sont en place mais font
    144 à 360 px de large ; recadrage 3:4 autour du visage à conserver)
-6. Logo SVG vectoriel officiel
-7. Rendu OG 1200×630
-8. ⚠️ Vérifier le temps de déploiement réel avant publication — le site
+5. Logo SVG vectoriel officiel
+6. Rendu OG 1200×630
+7. ⚠️ Vérifier le temps de déploiement réel avant publication — le site
    affiche « ≈ 5 s » (compteur de la section « Comment ça marche »)
 
 ## Garde-fous éditoriaux (décidés avec le brief)

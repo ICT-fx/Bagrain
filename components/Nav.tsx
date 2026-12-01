@@ -6,7 +6,7 @@ import Logo from "@/components/ui/Logo";
 import LangSwitch from "@/components/ui/LangSwitch";
 import { scrollToAnchor } from "@/lib/scroll";
 
-const SECTION_IDS = ["sac", "solution", "anatomie", "equipe", "salon"];
+const SECTION_IDS = ["sac", "solution", "anatomie", "equipe"];
 
 /** Barre fixe translucide, panneau plein écran sur mobile. */
 export default function Nav() {
@@ -21,7 +21,6 @@ export default function Nav() {
     { href: "#solution", label: t.nav.how },
     { href: "#anatomie", label: t.nav.anatomy },
     { href: "#equipe", label: t.nav.team },
-    { href: "#salon", label: t.nav.salon },
   ];
 
   useEffect(() => {

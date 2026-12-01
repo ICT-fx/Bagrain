@@ -7,7 +7,7 @@ Les fichiers sources (PNG haute définition, fond studio blanc) sont attendus
     python3 scripts/visuels.py            # régénère tout
     python3 scripts/visuels.py --profil   # + relève le profil et les points chauds
 
-Trois traitements :
+Deux traitements :
 
 * **détourage** (`Sac face avant`, `Image Capuche dépliée`) — inondation
   depuis les bords pour le fond blanc, puis croissance de région à tolérance
@@ -19,7 +19,6 @@ Trois traitements :
   V2 sans annotations » d'OCCO rendue à 3× : simple recadrage haute
   définition. L'ancienne voie (`desannoter`, inpainting des légendes de la
   planche basse définition) laissait des bavures et un rendu flou.
-* **conversion** (`Image stand`) — simple passage en WebP.
 
 Dépendances : numpy, scipy, scikit-image, opencv-python, Pillow, et `cwebp`
 (paquet webp de Homebrew).
@@ -243,9 +242,6 @@ def main() -> None:
 
     webp(planche_hd(ROOT / "Planche sans annotations.jpg"),
          OUT / "schema-technique-hd.webp", 90)
-
-    webp(Image.open(ROOT / "Image stand.png").convert("RGB"),
-         OUT / "stand-salon.webp", 86)
 
     if "--profil" in sys.argv:
         print("\n# lib/bag-silhouette.ts — BAG_TOP_EDGE")

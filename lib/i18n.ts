@@ -25,7 +25,6 @@ const fr = {
     how: "Comment ça marche",
     anatomy: "Anatomie",
     team: "Équipe",
-    salon: "Salon",
     cta: "Être prévenu du lancement",
   },
   hero: {
@@ -33,7 +32,7 @@ const fr = {
     titleLines: ["Garde les mains libres,", "et la tête au sec."],
     sub: "Une nouvelle solution intégrée au sac pour vous protéger de la pluie et continuer vos activités, sans jamais vous ralentir. La capuche se déploie en quelques secondes et couvre votre tête tout en gardant vos mains libres.",
     ctaPrimary: "Voir le sac",
-    ctaSecondary: "Nous rencontrer au salon",
+    ctaSecondary: "Devenir distributeur",
     scroll: "Défiler",
     imgAlt:
       "Sac à dos BAGRAIN vu de face : logo bleu sur le tissu gris, poche avant noire et capuche de pluie repliée en arceau au-dessus du sac",
@@ -178,22 +177,6 @@ const fr = {
       { name: "Bpifrance", note: "" },
     ],
   },
-  salon: {
-    kicker: "Salon",
-    title: "RDV à ISPO",
-    body: "Un prototype s’essaie mieux qu’il ne se raconte.\nPassez sur le stand : déployez la capuche vous-même, posez-nous vos questions !",
-    eventName: "Nom du salon",
-    dates: "Dates",
-    place: "Lieu",
-    hallStand: "Hall & stand",
-    meet: "Prendre rendez-vous sur le stand",
-    addCal: "Ajouter au calendrier",
-    icsDescription:
-      "Rencontrez BAGRAIN sur son stand — le sac à dos à capuche intégrée.",
-    photoAlt:
-      "Le stand BAGRAIN à ISPO Amsterdam : mannequin portant le sac capuche déployée, sac posé sur le comptoir et kakémono de présentation",
-    photoNote: "Le stand BAGRAIN : produit à essayer sur place",
-  },
   contact: {
     kicker: "Rester au courant",
     title: "Lancement en approche",
@@ -277,10 +260,6 @@ const fr = {
           p: "Uniquement pour vous informer du lancement de BAGRAIN et répondre à vos demandes. Vos données ne sont ni revendues, ni partagées à des fins publicitaires.",
         },
         {
-          h: "Prise de rendez-vous",
-          p: "La réservation d’un rendez-vous sur notre stand passe par Calendly (Calendly LLC), qui recueille les informations saisies (nom, email, société, fonction, téléphone) pour organiser la rencontre. Voir la politique de confidentialité de Calendly : calendly.com/privacy.",
-        },
-        {
           h: "Durée et hébergement",
           p: "Les données sont conservées jusqu’au lancement commercial puis au maximum 3 ans, sur des services hébergés de préférence dans l’Union européenne. Les adresses et messages sont traités par Resend (Resend, Inc., États-Unis), notre prestataire d’envoi d’emails.",
         },
@@ -323,7 +302,6 @@ const en: Dict = {
     how: "How it works",
     anatomy: "Anatomy",
     team: "Team",
-    salon: "Trade show",
     cta: "Get launch updates",
   },
   hero: {
@@ -331,7 +309,7 @@ const en: Dict = {
     titleLines: ["Keep your hands free,", "and your head dry."],
     sub: "A new solution integrated into your backpack to protect you from the rain and keep you moving, without ever slowing you down. The hood deploys in seconds, covering your head while keeping your hands free.",
     ctaPrimary: "See the bag",
-    ctaSecondary: "Meet us at the show",
+    ctaSecondary: "Become a distributor",
     scroll: "Scroll",
     imgAlt:
       "BAGRAIN backpack seen from the front: blue logo on grey fabric, black front pocket and rain hood folded as an arch over the top of the bag",
@@ -474,22 +452,6 @@ const en: Dict = {
       { name: "Bpifrance", note: "" },
     ],
   },
-  salon: {
-    kicker: "Trade show",
-    title: "Meet us at ISPO",
-    body: "A prototype is better experienced than explained.\nStop by our booth: deploy the hood yourself and ask us anything!",
-    eventName: "Show name",
-    dates: "Dates",
-    place: "Location",
-    hallStand: "Hall & stand",
-    meet: "Book a meeting at the stand",
-    addCal: "Add to calendar",
-    icsDescription:
-      "Meet BAGRAIN at the stand — the backpack with a built-in hood.",
-    photoAlt:
-      "The BAGRAIN stand at ISPO Amsterdam: a mannequin wearing the bag with the hood up, a bag on the counter and a presentation roll-up",
-    photoNote: "The BAGRAIN stand: product to try on site",
-  },
   contact: {
     kicker: "Stay in the loop",
     title: "Launch approaching",
@@ -571,10 +533,6 @@ const en: Dict = {
         {
           h: "Why",
           p: "Solely to keep you informed about the BAGRAIN launch and to answer your requests. Your data is never sold or shared for advertising purposes.",
-        },
-        {
-          h: "Booking a meeting",
-          p: "Meetings at our stand are booked through Calendly (Calendly LLC), which collects the details you enter (name, email, company, job title, phone) to organise the meeting. See Calendly’s privacy policy: calendly.com/privacy.",
         },
         {
           h: "Retention and hosting",
