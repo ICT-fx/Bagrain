@@ -100,7 +100,7 @@ const fr = {
       {
         title: "Sac",
         rows: [
-          ["Dimensions", "Largeur 30 cm\nHauteur 45 cm\nProfondeur 17 cm"],
+          ["Dimensions", "Largeur 31 cm\nHauteur 45 cm\nProfondeur 19 cm"],
           ["Volume", "25 litres"],
           ["Poids", "1 kg"],
           ["Poche ordinateur", "Compatible 17 pouces, fond anti-chocs"],
@@ -375,7 +375,7 @@ const en: Dict = {
       {
         title: "Bag",
         rows: [
-          ["Dimensions", "Width 30 cm\nHeight 45 cm\nDepth 17 cm"],
+          ["Dimensions", "Width 31 cm\nHeight 45 cm\nDepth 19 cm"],
           ["Volume", "25 liters"],
           ["Weight", "1 kg"],
           ["Laptop pocket", "Fits 17-inch laptops, shock-absorbing base"],
